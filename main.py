@@ -52,7 +52,7 @@ def process_image(input_path: Path):
     output[y : y + qr_size, x : x + qr_size] = qr
 
     # Save result under builds
-    build_dir = Path(__file__).parent / "builds"
+    build_dir = Path(__file__).parent / "build"
     build_dir.mkdir(exist_ok=True)
 
     output_path = build_dir / f"{input_path.stem}.png"
