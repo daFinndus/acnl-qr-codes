@@ -27,8 +27,8 @@ def process_image(input_path: Path):
     output_height = 480
 
     # QR code dimensions and position
-    qr_size = 180
-    margin = 150
+    qr_size = 280
+    margin = 100
 
     # Perspective correction
     # This is basically a QR sized rect
